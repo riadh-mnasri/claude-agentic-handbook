@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 license = "MIT"
 authors = [{ name = "Riadh MNASRI" }]
 dependencies = [
-    "anthropic>=2.3",
+    "anthropic>=2.18",
     "claude-agent-sdk>=0.2.175",
     "mcp>=2.3",
 ]

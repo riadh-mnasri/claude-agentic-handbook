@@ -6,7 +6,7 @@ plugins {
 repositories { mavenCentral() }
 
 dependencies {
-    implementation("com.anthropic:anthropic-java:3.3.0")
+    implementation("com.anthropic:anthropic-java:3.18.0")
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin:2.19.4")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2")
     implementation("io.modelcontextprotocol:kotlin-sdk:0.16.0")
