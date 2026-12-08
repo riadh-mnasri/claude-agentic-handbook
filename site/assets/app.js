@@ -8,7 +8,7 @@
     document.body.classList.toggle("nav-open", open);
     btn.setAttribute("aria-expanded", String(open));
     if (scrim) scrim.hidden = !open;
-    if (open) nav.querySelector('[aria-current="page"], a')?.focus({ preventScroll: true });
+    if (open) (nav.querySelector('[aria-current="page"]') ?? nav.querySelector('a'))?.focus({ preventScroll: true });
   };
   btn?.addEventListener("click", () => setOpen(!document.body.classList.contains("nav-open")));
   scrim?.addEventListener("click", () => setOpen(false));
