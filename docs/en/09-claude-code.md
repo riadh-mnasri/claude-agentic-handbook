@@ -86,4 +86,17 @@ git diff main | claude -p "Review this diff" --permission-mode plan
   can edit the same repo without stepping on each other.
 - `claude --cloud "task"` or claude.ai/code runs it remotely.
 
+## What's new in late 2026
+
+- **Code Mode** (experimental, November): Claude writes a script that chains
+  several tool calls and only puts the useful result back into context.
+- **Plugins**: `/plugin install owner/repo` installs from a git repository
+  without a restart (December).
+- **Review**: `/code-review` reads `REVIEW.md` and sorts findings into
+  Important, Pre-existing or Nit.
+- **Hooks**: an `Interrupt` event, and `"onFailure": "block"` so a failing hook
+  blocks the action instead of letting it through.
+- **Permissions**: `denyInsteadOfPrompting` denies instead of asking, useful in
+  headless runs.
+
 Next: [10. Agent SDK and Managed Agents](10-agent-sdk-and-managed-agents.md).

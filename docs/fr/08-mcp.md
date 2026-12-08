@@ -66,4 +66,14 @@ Messages, un serveur distant se déclare avec `mcp_servers=[{"type": "url", ...}
   (`tests/test_evals_mcp_sdk.py`, `tests/evals-mcp-sdk.test.ts`) ; le test
   Kotlin relie un vrai client au serveur par des tubes (`McpServerTest.kt`).
 
+## Élicitation et tâches (fin 2026)
+
+- **Élicitation** (disponible pour tous depuis le 24 novembre 2026) : pendant un
+  appel, le serveur peut demander une précision à l'utilisateur via le client
+  (un formulaire avec un schéma simple) au lieu d'échouer ou de deviner.
+  Réservez-la aux vraies ambiguïtés ; ne demandez jamais de secret par ce biais.
+- **Tâches** : un outil long renvoie un identifiant de tâche, puis le client
+  suit son état et récupère le résultat. L'agent n'est plus bloqué par un
+  appel de plusieurs minutes.
+
 Suite : [09. Claude Code comme plateforme d'agents](09-claude-code.md).

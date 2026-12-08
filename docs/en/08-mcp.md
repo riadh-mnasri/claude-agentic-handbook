@@ -64,4 +64,14 @@ a remote server is declared with `mcp_servers=[{"type": "url", ...}]` **and**
   (`tests/test_evals_mcp_sdk.py`, `tests/evals-mcp-sdk.test.ts`); the Kotlin
   test wires a real client to the server through pipes (`McpServerTest.kt`).
 
+## Elicitation and tasks (late 2026)
+
+- **Elicitation** (generally available since November 24, 2026): during a call,
+  the server can ask the user for a detail through the client (a form with a
+  simple schema) instead of failing or guessing. Keep it for real ambiguity;
+  never ask for a secret this way.
+- **Tasks**: a long-running tool returns a task id, then the client tracks its
+  state and fetches the result. The agent is no longer blocked by a call that
+  takes minutes.
+
 Next: [09. Claude Code as an agent platform](09-claude-code.md).

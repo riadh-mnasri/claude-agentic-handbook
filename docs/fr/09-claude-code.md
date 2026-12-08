@@ -90,4 +90,17 @@ git diff main | claude -p "Relis ce diff" --permission-mode plan
   que plusieurs agents modifient le même dépôt sans se gêner.
 - `claude --cloud "tâche"` ou claude.ai/code la fait tourner à distance.
 
+## Nouveautés de fin 2026
+
+- **Code Mode** (expérimental, novembre) : Claude écrit un script qui enchaîne
+  plusieurs appels d'outils et ne remet dans le contexte que le résultat utile.
+- **Plugins** : `/plugin install owner/repo` installe depuis un dépôt git, sans
+  redémarrer (décembre).
+- **Revue** : `/code-review` lit `REVIEW.md` et classe ses remarques en
+  Important, Pre-existing ou Nit.
+- **Hooks** : événement `Interrupt`, et `"onFailure": "block"` pour qu'un hook
+  en échec bloque l'action au lieu de la laisser passer.
+- **Permissions** : `denyInsteadOfPrompting` refuse au lieu de demander, utile
+  en exécution headless.
+
 Suite : [10. Agent SDK et Managed Agents](10-agent-sdk-and-managed-agents.md).

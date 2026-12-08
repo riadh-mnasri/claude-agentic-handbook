@@ -78,4 +78,14 @@ Console to inspect every event.
 check the three rules people break most: the version is pinned, the stream is
 opened before the message is sent, and paused tool calls are answered.
 
+## Deploying in your cloud (December 2026)
+
+- Managed Agents is available on Amazon Bedrock since December 1: same agents
+  API, with billing and data on the AWS side.
+- The Terraform provider `anthropics/anthropic` (December 3) describes agents,
+  environments and keys as code, reviewed like everything else.
+- Workload authorization grants (December 8) give a workload scoped API access
+  without a stored long-lived key.
+- Message threads (beta) keep an agent's history on the server.
+
 Next: [11. Guardrails and security](11-guardrails-and-security.md).

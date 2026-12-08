@@ -81,4 +81,15 @@ d'exécution, et ses tests vérifient les trois règles les plus souvent
 enfreintes : la version est figée, le flux est ouvert avant l'envoi du
 message, et les appels en pause reçoivent une réponse.
 
+## Déployer dans votre cloud (décembre 2026)
+
+- Managed Agents est disponible sur Amazon Bedrock depuis le 1er décembre :
+  même API d'agents, facturation et données côté AWS.
+- Le fournisseur Terraform `anthropics/anthropic` (3 décembre) décrit agents,
+  environnements et clés comme du code, relu en revue comme le reste.
+- Les *workload authorization grants* (8 décembre) donnent à une charge de
+  travail un accès limité à l'API sans clé longue durée stockée.
+- Les fils de messages (*threads*, bêta) conservent l'historique d'un agent
+  côté serveur.
+
 Suite : [11. Garde-fous et sécurité](11-guardrails-and-security.md).
