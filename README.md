@@ -6,6 +6,8 @@ first API call to production: a 15-chapter guide plus runnable examples in
 scripted fake client, so the whole repository runs and is verified without an
 API key; the same code runs against the real API when you set one.
 
+**Read online: [claude-agentic-handbook.vercel.app](https://claude-agentic-handbook.vercel.app)**, on desktop and on phones, where the guide installs as an app.
+
 [Version française](README.fr.md)
 
 ## What you will learn

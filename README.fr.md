@@ -7,6 +7,8 @@ Chaque exemple est testé hors ligne avec un faux client scénarisé : tout le
 dépôt tourne et se vérifie sans clé d'API, et le même code tourne contre la
 vraie API dès que vous en fournissez une.
 
+**Lire en ligne : [claude-agentic-handbook.vercel.app](https://claude-agentic-handbook.vercel.app)**, sur ordinateur comme sur téléphone, où le guide s'installe comme une application.
+
 [English version](README.md)
 
 ## Ce que vous allez apprendre

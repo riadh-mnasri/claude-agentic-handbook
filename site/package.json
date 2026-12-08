@@ -1,0 +1,13 @@
+{
+  "name": "claude-agentic-handbook-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && npx serve dist -l 3680"
+  },
+  "devDependencies": {
+    "marked": "^18.4.1",
+    "mermaid": "^12.4.1"
+  }
+}

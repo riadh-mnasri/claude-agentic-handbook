@@ -21,3 +21,8 @@ build/
 .env.*
 !.env.example
 .DS_Store
+
+# Site
+site/dist/
+.vercel
+.env*

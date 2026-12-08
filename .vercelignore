@@ -1,0 +1,7 @@
+kotlin
+python
+typescript
+shared
+claude-code
+**/node_modules
+site/dist
