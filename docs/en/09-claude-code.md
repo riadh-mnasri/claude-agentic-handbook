@@ -98,5 +98,13 @@ git diff main | claude -p "Review this diff" --permission-mode plan
   blocks the action instead of letting it through.
 - **Permissions**: `denyInsteadOfPrompting` denies instead of asking, useful in
   headless runs.
+- **Mid-December** (2.1.346 to 2.1.348): `/eval-builder` (beta) measures
+  `/code-review` against the repository history; `rm` commands targeting the
+  home folder, the disk or system folders are refused; prompt attachments in
+  the `UserPromptSubmit` hook input; `lockedEffortLevel` locks the effort level
+  for an organization.
+- **MCP events** (beta, December 15): Claude Code reacts to events from an MCP
+  server. Same day: voice in Claude Code (beta) and SSH sessions GA in Claude
+  Desktop's Code tab.
 
 Next: [10. Agent SDK and Managed Agents](10-agent-sdk-and-managed-agents.md).

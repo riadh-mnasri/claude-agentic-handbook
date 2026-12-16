@@ -91,5 +91,8 @@ message, et les appels en pause reçoivent une réponse.
   travail un accès limité à l'API sans clé longue durée stockée.
 - Les fils de messages (*threads*, bêta) conservent l'historique d'un agent
   côté serveur.
+- Les outils asynchrones sont en GA (9 décembre) : Claude continue pendant
+  qu'un outil long tourne et reçoit le résultat plus tard. Le mode auto pour
+  les outils personnalisés de Managed Agents est en bêta.
 
 Suite : [11. Garde-fous et sécurité](11-guardrails-and-security.md).

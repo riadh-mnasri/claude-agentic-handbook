@@ -20,6 +20,7 @@ testé hors ligne.
 | 9. Qualité | [12](12-evals-and-observability.md) | `ex10` | mesurer un agent avant et après chaque changement |
 | 10. Production | [13](13-production.md) | | livrer : coût, latence, erreurs, refus, versionnement |
 | Référence | [14](14-glossary-and-resources.md) | | glossaire et sources officielles |
+| Veille | [15](15-whats-new.md) | | nouveautés datées, mises à jour chaque semaine |
 
 ## Trois réflexes à garder dès le premier jour
 

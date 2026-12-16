@@ -102,5 +102,13 @@ git diff main | claude -p "Relis ce diff" --permission-mode plan
   en échec bloque l'action au lieu de la laisser passer.
 - **Permissions** : `denyInsteadOfPrompting` refuse au lieu de demander, utile
   en exécution headless.
+- **Mi-décembre** (2.1.346 à 2.1.348) : `/eval-builder` (bêta) mesure
+  `/code-review` sur l'historique du dépôt ; refus des `rm` qui visent le
+  dossier personnel, le disque ou les dossiers système ; pièces jointes dans
+  l'entrée du hook `UserPromptSubmit` ; `lockedEffortLevel` verrouille l'effort
+  pour une organisation.
+- **Événements MCP** (bêta, 15 décembre) : Claude Code réagit aux événements
+  d'un serveur MCP. Le même jour, voix dans Claude Code (bêta) et sessions SSH
+  en GA dans l'onglet Code de Claude Desktop.
 
 Suite : [10. Agent SDK et Managed Agents](10-agent-sdk-and-managed-agents.md).

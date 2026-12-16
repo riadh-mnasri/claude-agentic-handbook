@@ -19,6 +19,7 @@ comes with runnable code in Python, TypeScript and Kotlin, tested offline.
 | 9. Quality | [12](12-evals-and-observability.md) | `ex10` | measure an agent before and after each change |
 | 10. Production | [13](13-production.md) | | ship: cost, latency, errors, refusals, versioning |
 | Reference | [14](14-glossary-and-resources.md) | | glossary and official sources |
+| Watch | [15](15-whats-new.md) | | dated changes, updated weekly |
 
 ## Three habits to keep from day one
 

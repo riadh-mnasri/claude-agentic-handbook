@@ -37,6 +37,7 @@ Start here: [docs/en/00-learning-path.md](docs/en/00-learning-path.md).
 | 12 | [Evals and observability](docs/en/12-evals-and-observability.md) |
 | 13 | [Production](docs/en/13-production.md) |
 | 14 | [Glossary and resources](docs/en/14-glossary-and-resources.md) |
+| 15 | [What's new](docs/en/15-whats-new.md) |
 
 ## Examples
 

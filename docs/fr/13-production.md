@@ -42,6 +42,10 @@ utilisez le petit modèle sur le chemin critique quand il suffit.
 - Rendez les outils idempotents quand c'est possible (un remboursement relancé ne doit pas payer deux fois).
 - Persistez l'état de l'agent pour les longues tâches, afin qu'un plantage reprenne au lieu de tout recommencer.
 
+- Observabilité : OpenTelemetry pour Claude Platform est en GA depuis le
+  16 décembre 2026 ; envoyez les traces de vos agents vers votre outil
+  existant.
+
 ## Versionnement et déploiement progressif
 
 - Versionnez prompts, descriptions d'outils et configurations d'agents comme

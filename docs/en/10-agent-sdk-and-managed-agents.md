@@ -87,5 +87,8 @@ opened before the message is sent, and paused tool calls are answered.
 - Workload authorization grants (December 8) give a workload scoped API access
   without a stored long-lived key.
 - Message threads (beta) keep an agent's history on the server.
+- Async tools are GA (December 9): Claude keeps working while a long tool
+  runs and receives the result later. Auto mode for custom tools in Managed
+  Agents is in beta.
 
 Next: [11. Guardrails and security](11-guardrails-and-security.md).

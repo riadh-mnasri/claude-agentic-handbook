@@ -48,4 +48,6 @@
 - Anthropic cookbooks: https://github.com/anthropics/claude-cookbooks
 - SDKs: https://github.com/anthropics (anthropic-sdk-python, anthropic-sdk-typescript, anthropic-sdk-java...)
 
+Next: [15. What's new](15-whats-new.md).
+
 Back to the [learning path](00-learning-path.md).

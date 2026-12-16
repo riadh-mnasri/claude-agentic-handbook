@@ -40,6 +40,9 @@ critical path where it is good enough.
 - Make tools idempotent where possible (a retried refund must not pay twice).
 - Persist agent state for long tasks so a crash resumes instead of restarting.
 
+- Observability: OpenTelemetry for the Claude Platform is GA since
+  December 16, 2026; send your agents' traces to your existing tool.
+
 ## Versioning and rollout
 
 - Version prompts, tool descriptions and agent configs like code

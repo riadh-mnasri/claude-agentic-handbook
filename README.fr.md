@@ -38,6 +38,7 @@ Commencer ici : [docs/fr/00-learning-path.md](docs/fr/00-learning-path.md).
 | 12 | [Évaluations et observabilité](docs/fr/12-evals-and-observability.md) |
 | 13 | [Production](docs/fr/13-production.md) |
 | 14 | [Glossaire et ressources](docs/fr/14-glossary-and-resources.md) |
+| 15 | [Nouveautés](docs/fr/15-whats-new.md) |
 
 ## Les exemples
 
