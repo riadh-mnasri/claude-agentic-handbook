@@ -57,8 +57,8 @@ it, what it returns, and its limits. Compare:
 - **Tools that match tasks, not your database tables.** `check_refund_eligibility`
   encodes the policy; the model does not have to rebuild it from raw rows.
 - **Strict schemas.** `required`, `enum`, `minimum`/`maximum`,
-  `additionalProperties: false`. Set `strict: true` on the tool to guarantee the
-  input validates.
+  `additionalProperties: false`. Set `strict: true` on the tool to constrain the
+  input to the schema.
 - **Concise, useful results.** Return what the next decision needs, not a
   10 000-line dump. Paginate and truncate with a note ("showing 20 of 340").
 - **Actionable errors.** "Unknown order ORD-9999. Ids look like ORD-1234."
@@ -81,7 +81,14 @@ it, what it returns, and its limits. Compare:
 
 When you only need JSON back, do not create a fake tool: use
 `output_config={"format": {"type": "json_schema", "schema": ...}}` (examples
-01, 03, 05, 06, 07, 10). The answer is guaranteed to match the schema.
+01, 03, 05, 06, 07, 10). The schema constrains the answer.
+
+Be careful with Opus 5.6 and Sonnet 5.6 (December 21, 2026): neither structured
+outputs nor `strict: true` guarantees a schema match any more. A response that
+cannot match ends with `schema_enforcement_failed`, or a 400 error on Amazon
+Bedrock. Handle both before switching models. The examples in this guide use
+`claude-opus-5-5`, which keeps the guarantee.
+[Details](https://claude.com/changelog/structured-outputs-v2).
 
 Note: the latest models no longer accept forcing a specific tool with
 `tool_choice` (`{"type": "tool"}` or `{"type": "any"}`). Use `auto`, an

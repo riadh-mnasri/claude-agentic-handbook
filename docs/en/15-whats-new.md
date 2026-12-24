@@ -1,6 +1,16 @@
 # 15. What's new
 
-Update of December 16, 2026. Official sources: [Claude changelog](https://claude.com/changelog), [Claude Code changelog](https://code.claude.com/docs/en/changelog), [MCP blog](https://blog.modelcontextprotocol.io/).
+Update of December 24, 2026. Official sources: [Claude changelog](https://claude.com/changelog), [Claude Code changelog](https://code.claude.com/docs/en/changelog), [MCP blog](https://blog.modelcontextprotocol.io/).
+
+## Week of December 17 to 24, 2026
+
+- **Claude Opus 5.6 and Claude Sonnet 5.6** (December 21): new Opus and Sonnet models, IDs `claude-opus-5-6` and `claude-sonnet-5-6`, at the same price as the 5.5 models. On Enterprise they are off by default. [Announcement](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6).
+- **Check before migrating**: on both models, structured outputs and `strict: true` no longer guarantee a schema match. A response that cannot match ends with `schema_enforcement_failed` (a 400 error on Amazon Bedrock). See [chapter 4](04-agent-loop-and-tools.md). [Details](https://claude.com/changelog/structured-outputs-v2).
+- **Thinking**: it is always on in Sonnet 5.6, and `thinking.type: "between_tools"` returns a 400 error. Thinking summaries arrive in one block, without streaming, on both models. [Details](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on).
+- **MCP**: Skills delivered by an MCP server are GA (December 18). The Messages API MCP connector passes on images returned by a tool (beta, `mcp-client-2026-11-21` header). See [chapter 8](08-mcp.md).
+- **Claude Code 2.1.349 to 2.1.358**: `/code-review --stack` for a stack of branches, deny and ask rules on one MCP tool parameter, up to 64 subagents at once, Medium effort by default on Opus 5.6 and Sonnet 5.6. See [chapter 9](09-claude-code.md).
+- **Files and connectors** GA (December 18): Claude sends a file to a connected app or saves one the app offers.
+- **Deadlines**: the experimental advisor in Claude Code turns off on January 5, 2027. Auto mode will require Claude Code 2.1.345 or later from February 16, 2027. [Details](https://claude.com/changelog/auto-mode-changes-february-16).
 
 ## Week of December 9 to 16, 2026
 
@@ -23,7 +33,7 @@ Update of December 16, 2026. Official sources: [Claude changelog](https://claude
 
 ## Models
 
-No new Claude model in December. The lineup remains Fable 5.2 and Mythos 5.2 (November 9), Opus 5.5, Sonnet 5.5 and Haiku 5.5. Claude Sonnet 4.5 was retired on November 30.
+The current lineup: Fable 5.2 and Mythos 5.2 (November 9), Opus 5.6 and Sonnet 5.6 (December 21), Haiku 5.5. Opus 5.5 and Sonnet 5.5 remain available. Claude Sonnet 4.5 was retired on November 30.
 
 ## Across the ecosystem
 

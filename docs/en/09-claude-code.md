@@ -106,5 +106,9 @@ git diff main | claude -p "Review this diff" --permission-mode plan
 - **MCP events** (beta, December 15): Claude Code reacts to events from an MCP
   server. Same day: voice in Claude Code (beta) and SSH sessions GA in Claude
   Desktop's Code tab.
+- **Late December** (2.1.349 to 2.1.358): Opus 5.6 and Sonnet 5.6 by default on
+  most plans, at Medium effort; `/code-review --stack` reviews a stack of
+  branches; deny and ask rules on one MCP tool parameter; up to 64 subagents at
+  once.
 
 Next: [10. Agent SDK and Managed Agents](10-agent-sdk-and-managed-agents.md).

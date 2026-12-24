@@ -19,7 +19,7 @@ flowchart LR
 ```
 
 Example 01 is the smallest useful version: one call, a precise system prompt,
-and a JSON schema (`output_config.format`) that guarantees a parseable answer.
+and a JSON schema (`output_config.format`) that constrains the answer format.
 
 ## Workflow or agent?
 

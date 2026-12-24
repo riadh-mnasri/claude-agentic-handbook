@@ -59,7 +59,7 @@ quand l'utiliser, ce qu'il renvoie, et ses limites. Comparez :
   encode la politique ; le modèle n'a pas à la reconstruire à partir de lignes brutes.
 - **Des schémas stricts.** `required`, `enum`, `minimum`/`maximum`,
   `additionalProperties: false`. Mettez `strict: true` sur l'outil pour
-  garantir que l'entrée est valide.
+  contraindre l'entrée au schéma.
 - **Des résultats concis et utiles.** Renvoyez ce dont la décision suivante a
   besoin, pas 10 000 lignes. Paginez et tronquez avec une mention (« 20 sur 340 affichés »).
 - **Des erreurs exploitables.** « Commande ORD-9999 inconnue. Les identifiants
@@ -83,7 +83,15 @@ quand l'utiliser, ce qu'il renvoie, et ses limites. Comparez :
 
 Quand vous voulez seulement du JSON en retour, ne créez pas un faux outil :
 utilisez `output_config={"format": {"type": "json_schema", "schema": ...}}`
-(exemples 01, 03, 05, 06, 07, 10). La réponse respecte le schéma, c'est garanti.
+(exemples 01, 03, 05, 06, 07, 10). Le schéma contraint la réponse.
+
+Attention avec Opus 5.6 et Sonnet 5.6 (21 décembre 2026) : ni les sorties
+structurées ni `strict: true` ne garantissent plus le respect du schéma. Une
+réponse qui ne peut pas s'y conformer se termine par
+`schema_enforcement_failed`, et par une erreur 400 sur Amazon Bedrock. Traitez
+les deux cas avant de changer de modèle. Les exemples du guide utilisent
+`claude-opus-5-5`, qui conserve la garantie.
+[Détails](https://claude.com/changelog/structured-outputs-v2).
 
 À noter : les modèles les plus récents n'acceptent plus d'imposer un outil
 précis via `tool_choice` (`{"type": "tool"}` ou `{"type": "any"}`). Utilisez

@@ -11,7 +11,7 @@
 | **Appel d'outil (function calling)** | Le modèle demande à votre code d'exécuter une fonction avec des arguments JSON |
 | **Outil serveur** | Un outil exécuté par Anthropic (recherche web, exécution de code) |
 | **Sorties structurées** | Des réponses contraintes par un schéma JSON (`output_config.format`) |
-| **Raison d'arrêt (stop reason)** | Pourquoi le modèle s'est arrêté : `end_turn`, `tool_use`, `max_tokens`, `refusal`... |
+| **Raison d'arrêt (stop reason)** | Pourquoi le modèle s'est arrêté : `end_turn`, `tool_use`, `max_tokens`, `refusal`, `schema_enforcement_failed`... |
 | **Effort** | Combien le modèle réfléchit et travaille par réponse (de `low` à `max`) |
 | **Réflexion adaptative** | Le modèle décide quand et combien raisonner |
 | **Cache de prompt** | Réutiliser un préfixe de prompt déjà traité, pour une fraction du prix |

@@ -11,7 +11,7 @@
 | **Tool / function calling** | The model asks your code to run a function with JSON arguments |
 | **Server tool** | A tool executed by Anthropic (web search, code execution) |
 | **Structured outputs** | Responses constrained to a JSON schema (`output_config.format`) |
-| **Stop reason** | Why the model stopped: `end_turn`, `tool_use`, `max_tokens`, `refusal`... |
+| **Stop reason** | Why the model stopped: `end_turn`, `tool_use`, `max_tokens`, `refusal`, `schema_enforcement_failed`... |
 | **Effort** | How much the model thinks and works per response (`low` to `max`) |
 | **Adaptive thinking** | The model decides when and how much to reason |
 | **Prompt caching** | Reusing a processed prompt prefix at a fraction of the price |

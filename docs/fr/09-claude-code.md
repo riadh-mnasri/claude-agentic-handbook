@@ -110,5 +110,9 @@ git diff main | claude -p "Relis ce diff" --permission-mode plan
 - **Événements MCP** (bêta, 15 décembre) : Claude Code réagit aux événements
   d'un serveur MCP. Le même jour, voix dans Claude Code (bêta) et sessions SSH
   en GA dans l'onglet Code de Claude Desktop.
+- **Fin décembre** (2.1.349 à 2.1.358) : Opus 5.6 et Sonnet 5.6 par défaut sur la
+  plupart des offres, avec un effort Medium ; `/code-review --stack` relit une
+  pile de branches ; règles deny et ask sur un paramètre d'outil MCP ; jusqu'à
+  64 sous-agents simultanés.
 
 Suite : [10. Agent SDK et Managed Agents](10-agent-sdk-and-managed-agents.md).

@@ -19,8 +19,8 @@ flowchart LR
 ```
 
 L'exemple 01 en est la version utile la plus petite : un appel, un prompt
-système précis, et un schéma JSON (`output_config.format`) qui garantit une
-réponse analysable.
+système précis, et un schéma JSON (`output_config.format`) qui contraint le
+format de la réponse.
 
 ## Workflow ou agent ?
 
